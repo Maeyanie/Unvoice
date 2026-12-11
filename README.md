@@ -29,7 +29,8 @@ Unvoice isn't affiliated with SkyrimNet or with any of the mods in its default l
 - Fuz Ro D-oh **for your game version**, as its builds can be for one version only:
   [Fuz Ro D-oh](https://www.nexusmods.com/skyrimspecialedition/mods/15109) 2.5 for 1.6.1170 and 2.6 for
   1.7.104, or on VR [Fuz Ro D'oh VR](https://www.nexusmods.com/skyrimspecialedition/mods/91644), which
-  has subtitles always on
+  has subtitles always on. Unvoice can't work without it: it supplies the timed silence that SkyrimNet
+  voices. It also shows subtitles for muted lines, whatever your subtitle setting (see [Limits](#limits))
 - SkyrimNet, with **Voice Silent NPCs** turned on, if you want TTS
 
 ## Use
@@ -90,6 +91,9 @@ update, Unvoice mutes nothing and says so in the log.
 - Speech played as a plain sound effect, outside dialogue, isn't caught.
 - Muted lines lose their recorded lip sync.
 - Fuz Ro D-oh caps its silence at 10 seconds per response, which may be shorter than the TTS.
+- Fuz Ro D-oh shows a subtitle for every line it makes silent, muted lines included, even with
+  subtitles turned off, and has no setting for this. Other lines follow your subtitle setting, except
+  on VR, where Fuz Ro D'oh VR shows subtitles for all dialogue.
 - Plugin names with non-ASCII characters need the INI saved in the system's ANSI code page.
 
 ## How it works
