@@ -69,7 +69,7 @@ never paths, filenames, names or dialogue.
 
 ## Compatibility
 
-Tested in game only on Skyrim 1.6.1170, with Fuz Ro D-oh 2.5 and SkyrimNet 1.2.0 and 1.3.1. Other 1.5.x
+Tested in game only on Skyrim 1.6.1170, with Fuz Ro D-oh 2.5 and SkyrimNet 1.2.0, 1.3.1 and 1.4.2. Other 1.5.x
 and 1.6.x versions may work but are untested.
 
 1.7.104 and VR support are experimental. They've been checked against those versions' Address Library
